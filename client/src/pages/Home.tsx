@@ -2,9 +2,11 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
+import { Skills } from "@/components/sections/Skills";
 import { Work } from "@/components/sections/Work";
 import { Philosophy } from "@/components/sections/Philosophy";
 import { Process } from "@/components/sections/Process";
+import { Testimonials } from "@/components/sections/Testimonials";
 import { Contact } from "@/components/sections/Contact";
 import { motion, useScroll, useSpring } from "framer-motion";
 
@@ -29,9 +31,11 @@ export default function Home() {
       <main>
         <Hero />
         <About />
+        <Skills />
         <Work />
         <Philosophy />
         <Process />
+        <Testimonials />
         <Contact />
       </main>
 

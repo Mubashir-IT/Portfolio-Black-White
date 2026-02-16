@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 const navItems = [
   { name: "Work", to: "work" },
   { name: "About", to: "about" },
+  { name: "Skills", to: "skills" },
   { name: "Philosophy", to: "philosophy" },
   { name: "Process", to: "process" },
   { name: "Contact", to: "contact" },
