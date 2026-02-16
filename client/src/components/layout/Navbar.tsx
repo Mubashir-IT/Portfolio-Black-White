@@ -1,12 +1,13 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-scroll";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Moon, Sun, Terminal } from "lucide-react";
+import { Menu, X, Moon, Sun, Terminal, FileDown } from "lucide-react";
 import { useTheme } from "@/hooks/use-theme";
 import { Button } from "@/components/ui/button";
 
 const navItems = [
   { name: "Work", to: "work" },
+  { name: "About", to: "about" },
   { name: "Philosophy", to: "philosophy" },
   { name: "Process", to: "process" },
   { name: "Contact", to: "contact" },
@@ -45,7 +46,7 @@ export function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden md:flex items-center gap-6">
           {navItems.map((item) => (
             <Link
               key={item.name}
@@ -58,19 +59,29 @@ export function Navbar() {
               {item.name}
             </Link>
           ))}
-          <Button
-            variant="ghost"
-            size="icon"
-            onClick={toggleTheme}
-            className="ml-2 rounded-full"
-            aria-label="Toggle theme"
-          >
-            {theme === "dark" ? (
-              <Sun className="h-5 w-5" />
-            ) : (
-              <Moon className="h-5 w-5" />
-            )}
-          </Button>
+          
+          <div className="flex items-center gap-2 ml-4">
+            <Button variant="outline" size="sm" className="gap-2 rounded-full" asChild>
+              <a href="/cv.pdf" download>
+                <FileDown className="w-4 h-4" />
+                <span>CV</span>
+              </a>
+            </Button>
+
+            <Button
+              variant="ghost"
+              size="icon"
+              onClick={toggleTheme}
+              className="rounded-full"
+              aria-label="Toggle theme"
+            >
+              {theme === "dark" ? (
+                <Sun className="h-5 w-5" />
+              ) : (
+                <Moon className="h-5 w-5" />
+              )}
+            </Button>
+          </div>
         </div>
 
         {/* Mobile Toggle */}

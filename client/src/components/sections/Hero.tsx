@@ -31,9 +31,9 @@ export function Hero() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </Link>
-              <Link to="contact" smooth={true} duration={500} offset={-80}>
+              <Link to="about" smooth={true} duration={500} offset={-80}>
                 <Button variant="outline" size="lg" className="rounded-full px-8 w-full sm:w-auto text-base">
-                  Get In Touch
+                  About Me
                 </Button>
               </Link>
             </div>
