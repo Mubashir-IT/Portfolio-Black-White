@@ -1,0 +1,232 @@
+Create a **unique, professional Software Engineer Portfolio Website** for a developer named Mubashir Ali Haasan.
+
+IMPORTANT:
+This is NOT an AI-themed portfolio.
+Do NOT over-emphasize AI.
+Focus on engineering quality, product thinking, and real-world development skills.
+
+The website should feel like a **personal software studio** rather than a personal resume.
+
+---
+
+## TECH STACK
+
+Frontend:
+
+* React (Vite)
+* Tailwind CSS
+* TypeScript
+* Framer Motion (minimal, elegant animations)
+* React Router
+
+Backend:
+
+* NestJS backend for contact form
+* REST API
+* Nodemailer email integration
+
+---
+
+## DESIGN PHILOSOPHY
+
+Style inspiration:
+
+* Modern software company website
+* Clean developer documentation aesthetic
+* Minimal, confident, distraction-free design
+
+Design rules:
+
+* Light + Dark mode toggle
+* Large whitespace
+* Editorial typography
+* Subtle animations only
+* Professional color palette (neutral + single accent color)
+* No flashy gradients
+* No neon effects
+
+The website should communicate:
+clarity, engineering discipline, reliability.
+
+---
+
+## WEBSITE STRUCTURE
+
+1️⃣ NAVIGATION
+
+* Home
+* Work
+* Engineering
+* Projects
+* Process
+* About
+* Contact
+
+Sticky minimal navbar.
+
+---
+
+2️⃣ HERO SECTION
+Simple and confident.
+
+Headline:
+"Software Engineer building reliable and scalable web applications."
+
+Short intro explaining:
+
+* Full stack development
+* System design mindset
+* Clean architecture focus
+
+Buttons:
+View Work
+Get In Touch
+
+No exaggerated claims.
+
+---
+
+3️⃣ SELECTED WORK (MAIN SECTION)
+This replaces typical portfolio cards.
+
+Each project shown as a CASE STUDY preview:
+
+Include:
+
+* Problem
+* Approach
+* Technical Decisions
+* Outcome
+
+Cards open detailed project pages.
+
+---
+
+4️⃣ ENGINEERING PHILOSOPHY (UNIQUE SECTION)
+Explain how you think as a developer:
+
+Topics:
+
+* Writing maintainable code
+* API design principles
+* Performance mindset
+* Scalability awareness
+* User-focused development
+
+Presented like blog/editorial layout.
+
+---
+
+5️⃣ PROJECTS (TECHNICAL VIEW)
+Grid showing:
+
+* Project name
+* Stack
+* Architecture highlights
+* GitHub link
+
+Clean developer-focused layout.
+
+---
+
+6️⃣ DEVELOPMENT PROCESS
+Horizontal timeline:
+
+Understand → Design → Build → Test → Improve
+
+Each step explained briefly.
+
+---
+
+7️⃣ SKILLS SECTION (DIFFERENT STYLE)
+NOT progress bars.
+
+Instead:
+Technology grouped by purpose:
+
+Frontend Systems
+Backend Services
+Databases
+Real-Time Communication
+Tooling & Workflow
+
+Show experience notes instead of percentages.
+
+---
+
+8️⃣ ABOUT PAGE
+Professional narrative:
+
+* Journey into development
+* What problems you enjoy solving
+* Approach to learning
+* Collaboration style
+
+Editorial layout with readable typography.
+
+---
+
+9️⃣ CONTACT (FULLY FUNCTIONAL)
+Form fields:
+Name
+Email
+Message
+
+Backend:
+POST /contact
+
+Features:
+Validation
+Loading state
+Success message
+
+---
+
+🔟 FOOTER
+Minimal footer:
+Location
+Email
+GitHub
+LinkedIn
+
+---
+
+## ADVANCED REQUIREMENTS
+
+* SEO ready
+* Accessible components
+* Responsive layout
+* Clean folder architecture
+* Reusable components
+* Professional code comments
+* Production-ready structure
+
+---
+
+## FOLDER STRUCTURE
+
+/client
+/components
+/layouts
+/pages
+/data
+/styles
+
+/server (NestJS)
+/modules
+/controllers
+/services
+
+---
+
+## OUTPUT
+
+Generate:
+
+* Complete frontend code
+* Backend contact API
+* Setup instructions
+* Environment variables example
+* Run commands
+
+The final result must feel like a professional engineer’s personal software studio website — calm, confident, and mature.
