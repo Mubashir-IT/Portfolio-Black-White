@@ -21,7 +21,7 @@ const principles = [
 
 export function Philosophy() {
   return (
-    <section id="philosophy" className="section-padding">
+    <section id="philosophy" className="section-padding bg-muted/30">
       <div className="container-width">
         <div className="grid md:grid-cols-[1fr_2fr] gap-12">
           <div className="md:sticky md:top-32 h-fit">

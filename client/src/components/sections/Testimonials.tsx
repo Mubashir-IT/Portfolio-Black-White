@@ -21,7 +21,7 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section id="testimonials" className="py-24 bg-muted/30 section-padding">
+    <section id="testimonials" className="section-padding bg-muted/30">
       <div className="container-width">
         <div className="mb-16 text-center">
           <h2 className="text-3xl font-bold tracking-tight display-font sm:text-4xl mb-4">

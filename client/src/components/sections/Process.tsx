@@ -31,7 +31,7 @@ const steps = [
 
 export function Process() {
   return (
-    <section id="process" className="section-padding bg-primary/5">
+    <section id="process" className="section-padding bg-background">
       <div className="container-width">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Development Process</h2>

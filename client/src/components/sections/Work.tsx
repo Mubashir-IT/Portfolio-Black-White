@@ -38,7 +38,7 @@ const projects = [
 
 export function Work() {
   return (
-    <section id="work" className="section-padding bg-secondary/30">
+    <section id="work" className="section-padding bg-background">
       <div className="container-width">
         <div className="mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">Selected Work</h2>
